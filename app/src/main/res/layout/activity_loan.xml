@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etLoanId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Loan ID"/>
+
+    <EditText
+        android:id="@+id/etFarmer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Farmer Name"/>
+
+    <Button
+        android:id="@+id/btnLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Get Location"/>
+
+    <TextView
+        android:id="@+id/txtLocation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Location will appear here"
+        android:textSize="18sp"/>
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Loan Data"/>
+
+</LinearLayout>
